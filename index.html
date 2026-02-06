@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donation Services - Save Lives</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-heartbeat"></i> BloodConnect
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#emergency">Emergency Request</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#find-donors">Find Donors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blood-banks">Blood Banks</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#register">Register as Donor</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#camps">Blood Camps</a></li>
+                </ul>
+                <button class="btn btn-light ms-3" data-bs-toggle="modal" data-bs-target="#emergencyModal">
+                    <i class="fas fa-exclamation-triangle"></i> SOS Emergency
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-white">Donate Blood, Save Lives</h1>
+                    <p class="lead text-white">Every 2 seconds, someone needs blood. Your donation can save up to 3 lives.</p>
+                    <div class="mt-4">
+                        <button class="btn btn-danger btn-lg me-3" data-bs-toggle="modal" data-bs-target="#emergencyModal">
+                            <i class="fas fa-ambulance"></i> Need Blood Now
+                        </button>
+                        <a href="#register" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-hand-holding-heart"></i> Become a Donor
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1615461066159-fea0960485d5?w=600" alt="Blood Donation" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Blood Request Section -->
+    <section id="emergency" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold"><i class="fas fa-heartbeat text-danger"></i> Emergency Blood Requests</h2>
+                <p class="text-muted">Real-time urgent blood requirements</p>
+            </div>
+            
+            <!-- Emergency Alert Cards -->
+            <div class="row" id="emergencyRequests">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card border-danger shadow-sm emergency-card">
+                        <div class="card-header bg-danger text-white">
+                            <i class="fas fa-exclamation-circle"></i> CRITICAL - A+ Needed
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Patient: Emergency Case #1234</h5>
+                            <p class="mb-2"><i class="fas fa-map-marker-alt text-danger"></i> City General Hospital</p>
+                            <p class="mb-2"><i class="fas fa-tint text-danger"></i> Blood Type: <strong>A+</strong></p>
+                            <p class="mb-2"><i class="fas fa-vial text-danger"></i> Units Required: <strong>3</strong></p>
+                            <p class="mb-3"><i class="fas fa-clock text-danger"></i> <small>Posted: 15 mins ago</small></p>
+                            <button class="btn btn-danger w-100"><i class="fas fa-phone"></i> Contact: +1-234-567-8900</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card border-warning shadow-sm emergency-card">
+                        <div class="card-header bg-warning text-dark">
+                            <i class="fas fa-exclamation-triangle"></i> URGENT - O- Needed
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Patient: Sarah Johnson</h5>
+                            <p class="mb-2"><i class="fas fa-map-marker-alt text-warning"></i> St. Mary's Medical Center</p>
+                            <p class="mb-2"><i class="fas fa-tint text-warning"></i> Blood Type: <strong>O-</strong></p>
+                            <p class="mb-2"><i class="fas fa-vial text-warning"></i> Units Required: <strong>2</strong></p>
+                            <p class="mb-3"><i class="fas fa-clock text-warning"></i> <small>Posted: 45 mins ago</small></p>
+                            <button class="btn btn-warning w-100"><i class="fas fa-phone"></i> Contact: +1-234-567-8901</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card border-info shadow-sm emergency-card">
+                        <div class="card-header bg-info text-white">
+                            <i class="fas fa-info-circle"></i> NEEDED - B+ Required
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Patient: Michael Chen</h5>
+                            <p class="mb-2"><i class="fas fa-map-marker-alt text-info"></i> Metro Hospital</p>
+                            <p class="mb-2"><i class="fas fa-tint text-info"></i> Blood Type: <strong>B+</strong></p>
+                            <p class="mb-2"><i class="fas fa-vial text-info"></i> Units Required: <strong>1</strong></p>
+                            <p class="mb-3"><i class="fas fa-clock text-info"></i> <small>Posted: 2 hours ago</small></p>
+                            <button class="btn btn-info w-100 text-white"><i class="fas fa-phone"></i> Contact: +1-234-567-8902</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Find Donors Section -->
+    <section id="find-donors" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold"><i class="fas fa-search text-danger"></i> Find Blood Donors</h2>
+                <p class="text-muted">Search for donors by blood type and location</p>
+            </div>
+            
+            <!-- Search Filters -->
+            <div class="row mb-4">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <form id="donorSearchForm">
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <label class="form-label">Blood Type</label>
+                                        <select class="form-select" id="bloodType">
+                                            <option value="">All Types</option>
+                                            <option value="A+">A+</option>
+                                            <option value="A-">A-</option>
+                                            <option value="B+">B+</option>
+                                            <option value="B-">B-</option>
+                                            <option value="O+">O+</option>
+                                            <option value="O-">O-</option>
+                                            <option value="AB+">AB+</option>
+                                            <option value="AB-">AB-</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">City</label>
+                                        <input type="text" class="form-control" id="city" placeholder="Enter city">
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">&nbsp;</label>
+                                        <button type="submit" class="btn btn-danger w-100">
+                                            <i class="fas fa-search"></i> Search Donors
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Donor Results -->
+            <div class="row" id="donorResults">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card donor-card shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="blood-type-badge">A+</div>
+                            <h5 class="card-title mt-3">John Doe</h5>
+                            <p class="text-muted mb-2"><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+                            <p class="text-muted mb-2"><i class="fas fa-calendar"></i> Last Donation: 3 months ago</p>
+                            <p class="text-success mb-3"><i class="fas fa-check-circle"></i> Available</p>
+                            <button class="btn btn-outline-danger btn-sm"><i class="fas fa-envelope"></i> Contact</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card donor-card shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="blood-type-badge">O-</div>
+                            <h5 class="card-title mt-3">Emily Smith</h5>
+                            <p class="text-muted mb-2"><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</p>
+                            <p class="text-muted mb-2"><i class="fas fa-calendar"></i> Last Donation: 4 months ago</p>
+                            <p class="text-success mb-3"><i class="fas fa-check-circle"></i> Available</p>
+                            <button class="btn btn-outline-danger btn-sm"><i class="fas fa-envelope"></i> Contact</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card donor-card shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="blood-type-badge">B+</div>
+                            <h5 class="card-title mt-3">David Wilson</h5>
+                            <p class="text-muted mb-2"><i class="fas fa-map-marker-alt"></i> Chicago, IL</p>
+                            <p class="text-muted mb-2"><i class="fas fa-calendar"></i> Last Donation: 2 months ago</p>
+                            <p class="text-success mb-3"><i class="fas fa-check-circle"></i> Available</p>
+                            <button class="btn btn-outline-danger btn-sm"><i class="fas fa-envelope"></i> Contact</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card donor-card shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="blood-type-badge">AB+</div>
+                            <h5 class="card-title mt-3">Lisa Anderson</h5>
+                            <p class="text-muted mb-2"><i class="fas fa-map-marker-alt"></i> Houston, TX</p>
+                            <p class="text-muted mb-2"><i class="fas fa-calendar"></i> Last Donation: 5 months ago</p>
+                            <p class="text-success mb-3"><i class="fas fa-check-circle"></i> Available</p>
+                            <button class="btn btn-outline-danger btn-sm"><i class="fas fa-envelope"></i> Contact</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blood Banks Section -->
+    <section id="blood-banks" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold"><i class="fas fa-hospital text-danger"></i> Nearby Blood Banks</h2>
+                <p class="text-muted">Find blood banks and their current stock</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-building text-danger"></i> City Blood Bank</h5>
+                            <p class="mb-2"><i class="fas fa-map-marker-alt"></i> 123 Main Street, Downtown</p>
+                            <p class="mb-2"><i class="fas fa-phone"></i> +1-234-567-8910</p>
+                            <p class="mb-3"><i class="fas fa-clock"></i> 24/7 Open</p>
+                            
+                            <h6 class="mb-3">Available Blood Types:</h6>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-success">A+ (Available)</span>
+                                <span class="badge bg-warning">A- (Low)</span>
+                                <span class="badge bg-success">B+ (Available)</span>
+                                <span class="badge bg-danger">B- (Critical)</span>
+                                <span class="badge bg-success">O+ (Available)</span>
+                                <span class="badge bg-warning">O- (Low)</span>
+                                <span class="badge bg-success">AB+ (Available)</span>
+                                <span class="badge bg-success">AB- (Available)</span>
+                            </div>
+                            <button class="btn btn-outline-danger mt-3"><i class="fas fa-directions"></i> Get Directions</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-building text-danger"></i> Central Hospital Blood Bank</h5>
+                            <p class="mb-2"><i class="fas fa-map-marker-alt"></i> 456 Hospital Road, Medical District</p>
+                            <p class="mb-2"><i class="fas fa-phone"></i> +1-234-567-8920</p>
+                            <p class="mb-3"><i class="fas fa-clock"></i> Mon-Sat: 8AM-8PM</p>
+                            
+                            <h6 class="mb-3">Available Blood Types:</h6>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-success">A+ (Available)</span>
+                                <span class="badge bg-success">A- (Available)</span>
+                                <span class="badge bg-warning">B+ (Low)</span>
+                                <span class="badge bg-success">B- (Available)</span>
+                                <span class="badge bg-success">O+ (Available)</span>
+                                <span class="badge bg-danger">O- (Critical)</span>
+                                <span class="badge bg-warning">AB+ (Low)</span>
+                                <span class="badge bg-success">AB- (Available)</span>
+                            </div>
+                            <button class="btn btn-outline-danger mt-3"><i class="fas fa-directions"></i> Get Directions</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Register as Donor Section -->
+    <section id="register" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold"><i class="fas fa-user-plus text-danger"></i> Register as Blood Donor</h2>
+                <p class="text-muted">Join our community of life-savers</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form id="donorRegistrationForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Full Name *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Age *</label>
+                                        <input type="number" class="form-control" min="18" max="65" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Blood Type *</label>
+                                        <select class="form-select" required>
+                                            <option value="">Select Blood Type</option>
+                                            <option value="A+">A+</option>
+                                            <option value="A-">A-</option>
+                                            <option value="B+">B+</option>
+                                            <option value="B-">B-</option>
+                                            <option value="O+">O+</option>
+                                            <option value="O-">O-</option>
+                                            <option value="AB+">AB+</option>
+                                            <option value="AB-">AB-</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Phone Number *</label>
+                                        <input type="tel" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Email *</label>
+                                        <input type="email" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">City *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Address *</label>
+                                        <textarea class="form-control" rows="2" required></textarea>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Last Donation Date</label>
+                                        <input type="date" class="form-control">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Weight (kg) *</label>
+                                        <input type="number" class="form-control" min="50" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="terms" required>
+                                            <label class="form-check-label" for="terms">
+                                                I agree to be contacted in case of emergency blood requirement
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-danger btn-lg w-100">
+                                            <i class="fas fa-heart"></i> Register as Donor
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blood Donation Camps Section -->
+    <section id="camps" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold"><i class="fas fa-campground text-danger"></i> Upcoming Blood Donation Camps</h2>
+                <p class="text-muted">Find and participate in donation camps near you</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h5 class="card-title">Community Blood Drive</h5>
+                                <span class="badge bg-success">Upcoming</span>
+                            </div>
+                            <p class="mb-2"><i class="fas fa-calendar text-danger"></i> <strong>Feb 15, 2026</strong></p>
+                            <p class="mb-2"><i class="fas fa-clock text-danger"></i> 9:00 AM - 5:00 PM</p>
+                            <p class="mb-3"><i class="fas fa-map-marker-alt text-danger"></i> City Community Center</p>
+                            <p class="text-muted small mb-3">Join us for a community blood donation drive. Free health check-up and refreshments provided.</p>
+                            <button class="btn btn-outline-danger"><i class="fas fa-calendar-check"></i> Register for Camp</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h5 class="card-title">Corporate Blood Donation</h5>
+                                <span class="badge bg-success">Upcoming</span>
+                            </div>
+                            <p class="mb-2"><i class="fas fa-calendar text-danger"></i> <strong>Feb 20, 2026</strong></p>
+                            <p class="mb-2"><i class="fas fa-clock text-danger"></i> 10:00 AM - 4:00 PM</p>
+                            <p class="mb-3"><i class="fas fa-map-marker-alt text-danger"></i> Tech Plaza, Building A</p>
+                            <p class="text-muted small mb-3">Corporate blood donation camp organized in partnership with local hospitals.</p>
+                            <button class="btn btn-outline-danger"><i class="fas fa-calendar-check"></i> Register for Camp</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h5 class="card-title">University Blood Camp</h5>
+                                <span class="badge bg-success">Upcoming</span>
+                            </div>
+                            <p class="mb-2"><i class="fas fa-calendar text-danger"></i> <strong>Feb 25, 2026</strong></p>
+                            <p class="mb-2"><i class="fas fa-clock text-danger"></i> 8:00 AM - 6:00 PM</p>
+                            <p class="mb-3"><i class="fas fa-map-marker-alt text-danger"></i> State University Campus</p>
+                            <p class="text-muted small mb-3">Annual university blood donation camp. Students and faculty welcome to participate.</p>
+                            <button class="btn btn-outline-danger"><i class="fas fa-calendar-check"></i> Register for Camp</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Information Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold"><i class="fas fa-info-circle text-danger"></i> Why Donate Blood?</h2>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-friends fa-3x text-danger mb-3"></i>
+                            </div>
+                            <h5 class="card-title">Save Lives</h5>
+                            <p class="card-text text-muted">One blood donation can save up to three lives. Be a hero in someone's emergency.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-heartbeat fa-3x text-danger mb-3"></i>
+                            </div>
+                            <h5 class="card-title">Health Benefits</h5>
+                            <p class="card-text text-muted">Regular blood donation reduces iron overload and may lower heart disease risk.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt fa-3x text-danger mb-3"></i>
+                            </div>
+                            <h5 class="card-title">Free Health Check</h5>
+                            <p class="card-text text-muted">Get a free mini health screening including blood pressure, hemoglobin, and more.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Modal -->
+    <div class="modal fade" id="emergencyModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title"><i class="fas fa-exclamation-triangle"></i> Emergency Blood Request</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="emergencyRequestForm">
+                        <div class="mb-3">
+                            <label class="form-label">Patient Name *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Blood Type Required *</label>
+                            <select class="form-select" required>
+                                <option value="">Select Blood Type</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Units Required *</label>
+                            <input type="number" class="form-control" min="1" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Hospital Name *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Contact Number *</label>
+                            <input type="tel" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Urgency Level *</label>
+                            <select class="form-select" required>
+                                <option value="critical">Critical (Within 1 hour)</option>
+                                <option value="urgent">Urgent (Within 6 hours)</option>
+                                <option value="normal">Normal (Within 24 hours)</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Additional Details</label>
+                            <textarea class="form-control" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100">
+                            <i class="fas fa-paper-plane"></i> Submit Emergency Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5><i class="fas fa-heartbeat"></i> BloodConnect</h5>
+                    <p class="text-muted">Connecting donors with those in need. Save lives, one donation at a time.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#emergency" class="text-muted text-decoration-none">Emergency Requests</a></li>
+                        <li><a href="#find-donors" class="text-muted text-decoration-none">Find Donors</a></li>
+                        <li><a href="#register" class="text-muted text-decoration-none">Register</a></li>
+                        <li><a href="#camps" class="text-muted text-decoration-none">Blood Camps</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Emergency Hotline</h5>
+                    <p class="text-muted"><i class="fas fa-phone"></i> 1-800-BLOOD-911</p>
+                    <p class="text-muted"><i class="fas fa-envelope"></i> emergency@bloodconnect.org</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center text-muted">
+                <p class="mb-0">&copy; 2026 BloodConnect. All rights reserved. | Saving lives together.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
